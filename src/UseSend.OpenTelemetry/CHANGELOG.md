@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.OpenTelemetry-v1.1.5...UseSend.OpenTelemetry-v1.1.6) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Bump OpenTelemetry.Api from 1.19.1 to 1.20.1 ([#154](https://github.com/Christian-Schou/usesend-dotnet/issues/154)) ([8c9d811](https://github.com/Christian-Schou/usesend-dotnet/commit/8c9d8119ff95edb96aa3b80ad6dd213905bfce47))
+
 ## [1.1.5](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.OpenTelemetry-v1.1.4...UseSend.OpenTelemetry-v1.1.5) (2026-09-25)
 
 

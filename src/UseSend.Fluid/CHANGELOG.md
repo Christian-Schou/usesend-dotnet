@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.8](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.Fluid-v1.1.7...UseSend.Fluid-v1.1.8) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Bump Fluid.Core from 2.40.0 to 2.41.1 ([#151](https://github.com/Christian-Schou/usesend-dotnet/issues/151)) ([d8cc676](https://github.com/Christian-Schou/usesend-dotnet/commit/d8cc676bc9c4ab911fe33ac38ff39a80570d6562))
+* **deps:** Bump Microsoft.Extensions.DependencyInjection.Abstractions from 10.0.13 to 10.0.14 ([#153](https://github.com/Christian-Schou/usesend-dotnet/issues/153)) ([172b4c8](https://github.com/Christian-Schou/usesend-dotnet/commit/172b4c8dc22129efb3d318effe56584f7bc7c17d))
+
 ## [1.1.7](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.Fluid-v1.1.6...UseSend.Fluid-v1.1.7) (2026-10-23)
 
 

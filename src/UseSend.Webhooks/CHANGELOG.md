@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.9](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.Webhooks-v1.3.8...UseSend.Webhooks-v1.3.9) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Bump Microsoft.Extensions.DependencyInjection.Abstractions from 10.0.13 to 10.0.14 ([#153](https://github.com/Christian-Schou/usesend-dotnet/issues/153)) ([172b4c8](https://github.com/Christian-Schou/usesend-dotnet/commit/172b4c8dc22129efb3d318effe56584f7bc7c17d))
+
 ## [1.3.8](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend.Webhooks-v1.3.7...UseSend.Webhooks-v1.3.8) (2026-10-23)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.8](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend-v1.5.7...UseSend-v1.5.8) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Bump Microsoft.AspNetCore.WebUtilities from 8.0.33 to 8.0.34 ([#157](https://github.com/Christian-Schou/usesend-dotnet/issues/157)) ([5e4d922](https://github.com/Christian-Schou/usesend-dotnet/commit/5e4d922b27e81750cc97b06cb33c8698fa484c10))
+
 ## [1.5.7](https://github.com/Christian-Schou/usesend-dotnet/compare/UseSend-v1.5.6...UseSend-v1.5.7) (2026-11-03)
 
 
